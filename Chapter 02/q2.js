@@ -1,1 +1,0 @@
-var myName =  "Amna Mihqat";
